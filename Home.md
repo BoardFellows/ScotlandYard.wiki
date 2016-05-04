@@ -105,7 +105,7 @@ This is the request that will be made when someone loads the page for the first 
                                                               'underground': [...],
                                                               'river': [...],
                                                               }
-                                                    }
+                                                    }.
 
 
 # AUTHORIZED ROUTES (Require an auth token)

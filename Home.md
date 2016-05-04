@@ -155,9 +155,11 @@ The response should include the date of the last update made to the game and the
 ###### game
 (_Object_) A full representation of the game. It should have properties:
 * turns (_Array_) An array of turns, of type _Object_. For a post request, there should be only one turn present inside dictating the initial positions. Each turn has properties:
-  * det1: (_String_) The id of the node on the board that player occupies, or null if they haven't gone yet in this turn. 
+  * det1: (_Object_) This should have properties: 
+     *  node (_String_) The id of the node on the board that player occupies, or null if they haven't gone yet in this turn.
+     *  tokens (_Object_) This has properties _'taxi', 'bus', 'metro', and 'black'_, each of which are equal to the number of those tokens the user has. 
   * ... 
-  * mrX: (_String_) The id of the node on the board that player occupies, or null if they haven't gone yet in this turn.
+  * mrX: (_Object_) Same as for the detectives.
   * currentPlayer: (_String_) The string representation of the player whose turn it is, _e.g._ 'det1'. 
 * id (_String_) The database id of this game
 * players (_Array_) Official confirmation of this data type is pending. 
@@ -189,7 +191,8 @@ The response should include whether the move was successful or invalid as well a
 
 ###### round 
 (_Object_) The updated database representation of the current round, or a fresh round object if the posted move was the last move in that round and a new round needs to begin. It has properties: 
-* det1: (_String_) The id of the node on the board that player occupies, or null if they haven't gone yet in this turn. 
+* det1: (_Object_) This should have properties: 
+   *  node (_String_) The id of the node on the board that player occupies, or null if they haven't gone yet in this turn.
+   *  tokens (_Object_) This has properties _'taxi', 'bus', 'metro', and 'black'_, each of which are equal to the number of those tokens the user has. 
 * ... 
-* mrX: (_String_) The id of the node on the board that player occupies, or null if they haven't gone yet in this turn.
-* currentPlayer: (_String_) The _String_ representation of the player whose turn it is, _e.g._ 'det1'. 
+* mrX: (_Object_) Same as for the detectives. 

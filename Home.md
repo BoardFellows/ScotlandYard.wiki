@@ -4,8 +4,8 @@ All communication will be done with JSON.
 
 Communication from the server needs: 
 [a descriptive status code](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
-successful: true or false 
-message: An brief error message describing what went wrong or 'success' if it went fine
+error: true or false 
+message: An brief error message describing what went wrong or null if it went fine
 data: the data being sent. 
 
 Communication from the client needs to include the authentication token in the headers for all unauthorized routes. 

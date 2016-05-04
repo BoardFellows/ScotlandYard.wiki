@@ -99,7 +99,13 @@ This is the request that will be made when someone loads the page for the first 
 (_String_) A meaningful error message, null if 'error' field is false.
 
 ###### board 
-(_Object_) A full representation of the board--exact definition still pending. 
+(_Object_) An object with the following structure: {node_id: {
+                                                              'taxi': [node_id1, node_id2...], 
+                                                              'bus': [...],
+                                                              'underground': [...],
+                                                              'river': [...],
+                                                              }
+                                                    }
 
 
 # AUTHORIZED ROUTES (Require an auth token)

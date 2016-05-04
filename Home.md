@@ -36,7 +36,7 @@ The response should indicate whether the attempt was successful and give back da
 ###### message 
 (_String_) A meaningful error message, null if 'error' field is false.
 
-###### token 
+###### authToken 
 (_String_) The authorization token to use for subsequent requests. 
 
 ###### user 
@@ -63,7 +63,7 @@ The response should contain an authentication token that can be sent along with 
 ###### message 
 (_String_) A meaningful error message, null if 'error' field is false.
 
-###### token 
+###### authToken 
 (_String_) The authorization token to use for subsequent requests. 
 
 ###### user 

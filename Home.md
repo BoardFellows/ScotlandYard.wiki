@@ -173,9 +173,9 @@ The response should include the date of the last update made to the game and the
 * winner: (_String_) The userId of the player that won the game, or null if the game is pending or inProgress
 * currentPlayer: (_String_) The _String_ representation of the player whose turn it is, _e.g._ 'det1'. 
 
-## _/games/:gameId/rounds/_
+## _/games/:gameId
 
-## 'POST' MVP
+## 'PUT' MVP
 Requests will be made to this route to update the game in the database every time a user makes a move. Requests will include the player being moved, the token that was spent, and the node that they moved to. 
 
 The response should include whether the move was successful or invalid as well as whether the game has now ended (because someone collided w/ mr. x)
